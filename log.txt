@@ -1,0 +1,73 @@
+2025-10-19 11:51:06,918 INFO root: Screamer started.
+2025-10-19 11:51:06,971 ERROR root: Fatal error in main: RandomScheduler.__init__() missing 1 required positional argument: 'callback'
+Traceback (most recent call last):
+  File "C:\Users\StarMate\Desktop\screamer\main.py", line 33, in main
+    app = ScreamerGUI(root)
+  File "C:\Users\StarMate\Desktop\screamer\gui.py", line 35, in __init__
+    self.scheduler = RandomScheduler(self.config.get("chance_seconds", 6969), self._on_trigger_background)
+TypeError: RandomScheduler.__init__() missing 1 required positional argument: 'callback'
+2025-10-19 11:51:59,609 INFO root: Screamer started.
+2025-10-19 11:52:09,120 INFO root: Screamer exited cleanly.
+2025-10-19 11:55:26,905 INFO root: Screamer started.
+2025-10-19 11:55:39,043 INFO screamer.player: Запущено воспроизведение: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 11:55:39,043 ERROR screamer.player: Исключение в play loop: get_frame() got an unexpected keyword argument 'timeout'
+Traceback (most recent call last):
+  File "C:\Users\StarMate\Desktop\screamer\player.py", line 139, in _play_loop
+    frame, val = self._player.get_frame(timeout=1.0/30)
+  File "ffpyplayer\\player\\player.pyx", line 479, in ffpyplayer.player.player.MediaPlayer.get_frame
+TypeError: get_frame() got an unexpected keyword argument 'timeout'
+2025-10-19 11:55:41,746 INFO screamer.player: Overlay уничтожен, плеер остановлен.
+2025-10-19 11:57:13,669 INFO root: Screamer exited cleanly.
+2025-10-19 11:58:16,680 INFO root: Screamer started.
+2025-10-19 11:58:16,725 INFO root: Scheduler initialized with chance 1/10
+2025-10-19 11:58:23,555 INFO root: Scheduler started
+2025-10-19 11:58:35,562 INFO root: 🎯 Сработало событие скримера!
+2025-10-19 11:58:35,565 INFO screamer.gui: Trigger: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 11:58:35,566 INFO root: Scheduler stopped
+2025-10-19 11:58:36,604 INFO screamer.player: Запущено воспроизведение: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 11:58:36,605 ERROR screamer.player: Исключение в play loop: get_frame() got an unexpected keyword argument 'timeout'
+Traceback (most recent call last):
+  File "C:\Users\StarMate\Desktop\screamer\player.py", line 139, in _play_loop
+    frame, val = self._player.get_frame(timeout=1.0/30)
+  File "ffpyplayer\\player\\player.pyx", line 479, in ffpyplayer.player.player.MediaPlayer.get_frame
+TypeError: get_frame() got an unexpected keyword argument 'timeout'
+2025-10-19 11:58:39,309 INFO screamer.player: Overlay уничтожен, плеер остановлен.
+2025-10-19 11:58:40,418 INFO root: Scheduler started
+2025-10-19 11:58:42,421 INFO root: 🎯 Сработало событие скримера!
+2025-10-19 11:58:42,421 INFO screamer.gui: Trigger: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 11:58:42,422 INFO root: Scheduler stopped
+2025-10-19 11:58:43,442 INFO screamer.player: Запущено воспроизведение: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 11:58:43,443 ERROR screamer.player: Исключение в play loop: get_frame() got an unexpected keyword argument 'timeout'
+Traceback (most recent call last):
+  File "C:\Users\StarMate\Desktop\screamer\player.py", line 139, in _play_loop
+    frame, val = self._player.get_frame(timeout=1.0/30)
+  File "ffpyplayer\\player\\player.pyx", line 479, in ffpyplayer.player.player.MediaPlayer.get_frame
+TypeError: get_frame() got an unexpected keyword argument 'timeout'
+2025-10-19 11:58:46,103 INFO screamer.player: Overlay уничтожен, плеер остановлен.
+2025-10-19 11:58:48,154 INFO root: Screamer exited cleanly.
+2025-10-19 12:01:32,191 INFO root: Screamer started.
+2025-10-19 12:01:33,387 INFO root: RandomScheduler thread started.
+2025-10-19 12:01:43,860 INFO root: Triggering screamer event.
+2025-10-19 12:01:43,863 INFO screamer.gui: Trigger: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 12:01:43,897 INFO screamer.player: Запущено воспроизведение: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 12:01:43,898 ERROR screamer.player: Исключение в play loop: get_frame() got an unexpected keyword argument 'timeout'
+Traceback (most recent call last):
+  File "C:\Users\StarMate\Desktop\screamer\player.py", line 139, in _play_loop
+    frame, val = self._player.get_frame(timeout=1.0/30)
+  File "ffpyplayer\\player\\player.pyx", line 479, in ffpyplayer.player.player.MediaPlayer.get_frame
+TypeError: get_frame() got an unexpected keyword argument 'timeout'
+2025-10-19 12:01:46,597 INFO screamer.player: Overlay уничтожен, плеер остановлен.
+2025-10-19 12:01:47,027 INFO root: Screamer exited cleanly.
+2025-10-19 12:04:10,404 INFO root: Screamer started.
+2025-10-19 12:04:12,014 INFO root: RandomScheduler thread started.
+2025-10-19 12:04:23,143 INFO root: Triggering screamer event.
+2025-10-19 12:04:23,149 INFO root: RandomScheduler thread started.
+2025-10-19 12:04:23,181 INFO screamer.player: Запущено воспроизведение: C:\Users\StarMate\Desktop\screamer\video\Indian Phone Commercial Meme (Phoenix) [RIPaBj4Jhvo] (online-video-cutter.com).mp4
+2025-10-19 12:04:23,182 ERROR screamer.player: Исключение в play loop: get_frame() got an unexpected keyword argument 'timeout'
+Traceback (most recent call last):
+  File "C:\Users\StarMate\Desktop\screamer\player.py", line 139, in _play_loop
+    frame, val = self._player.get_frame(timeout=1.0/30)
+  File "ffpyplayer\\player\\player.pyx", line 479, in ffpyplayer.player.player.MediaPlayer.get_frame
+TypeError: get_frame() got an unexpected keyword argument 'timeout'
+2025-10-19 12:04:25,881 INFO screamer.player: Overlay уничтожен, плеер остановлен.
+2025-10-19 12:04:26,509 INFO root: Screamer exited cleanly.

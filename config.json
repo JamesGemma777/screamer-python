@@ -1,0 +1,6 @@
+{
+  "video_folder": "./video",
+  "selected_mode": "random",
+  "selected_file": "",
+  "chance_seconds": 10
+}

@@ -1,0 +1,4 @@
+tk
+ffpyplayer
+pyglet
+pywin32
